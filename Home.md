@@ -98,7 +98,7 @@ atmosphere 대기
 ## # 1  
 
 demographic 인구 통계  
-household 가구 (furniture X)
+household 가구 (furniture X)  
 structure = fabric 구조  
 preference 선호  
 setting 환경  
@@ -114,4 +114,93 @@ granite 화강암
 countertop 조리대 상판  
 property 부동산  
 
-## # 2
+## # 2  
+
+politician 정치가  
+consumption 소비  
+underlying 근본적인  
+driver 원인  
+biodiversity 생물 다양성  
+charged 격론을 불러 일으키는  
+oppose 반대하다  
+ethical 윤리적인  
+ground  이유  
+xenophobia 외국인 혐오  
+racism 인종차별  
+eugenics 우생학  
+per se 그 자체로는  
+disproportionate 불균형적인  
+share 몫  
+accommodate 수용하다  
+harvest 수확하다  
+annual 연간  
+wealthy 풍부한  
+
+## # 3  
+
+featuring 특집으로 하다  
+charismatic 카리스마 넘치는  
+moviegoers 관람객  
+first-hand 직접  
+extend 확대하다  
+mean 의도하다  
+threat 위협  
+overfishing 남획하다  
+exposed 노출시키다  
+pangolin 천산갑  
+apocalyptic 종말론적인  
+stardom 스타일, 스타의 지위  
+biodiversity 생물 다양성  
+conservation 보존  
+
+# chapter 23  
+
+## # 1  
+
+aspect 모습  
+appearance 외형  
+meet 충족시키다  
+extent ~한 정도로  
+explore 탐구, 분석하다.  
+adaptation 적응, 형태 (=evolution)  
+predator 포식자  
+ground-foraging 땅에서 먹이를 찾는  
+acquire 습득하다  
+`(In contrast 대조적으로)`  
+forage 먹이를 찾다  
+nest 집을 짓다  
+leaf litter 낙엽  
+measurement 치수  
+antennae 더듬이  
+alongside 나란히  
+flatter 납작한  
+mandible 아래턱 뼈  
+omnivore 잡식성  
+
+## # 2  
+
+rim 가장자리  
+crawl about 이리저리 돌아다니다  
+sucker-covered  빨판으로 덮인  
+seek out ~를 찾다  
+den 굴  
+seabed 해저  
+youngsters 젊은이들  
+refuge 피신, 도피  
+seal 물개  
+inedible 먹을 수 없는  
+fragment 조각  
+in piles 무더기로  
+relative 동족  
+tend 다루다  
+## # 3  
+
+minute 미세한  
+release 놓다  
+magnified 크게하다, 확대하다  
+skittle 볼링핀  
+deflect 방향을 바꾸다  
+From then on 그 다음 부터는  
+a fraction of a second 순식간  
+arrangement 배열  
+variation 변화  
