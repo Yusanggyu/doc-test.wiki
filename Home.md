@@ -52,4 +52,66 @@ description 설명,묘사
 meta-ethical 메타 윤리적인  
 nature 본질  
 judgement 판단  
+relative 상대적인  
 relative to ~와 관련하여  
+
+## # 2  
+
+geography 지형  
+in essence 본질적으로  
+strikingly 눈에 띄게  
+territory 지역  
+mountain-dominated 산악 지대가 많은  
+navigable 배가 다닐 수 있는 (항행할 수 있는)  
+cohesive 응집한  
+fertile 비옥한  
+much less ~은 말할 것도 없고  
+fastness 요새  
+small handful 소수의  
+oligarch 과두 정치의 독재자  
+unified 통일된  
+collage 모음  
+power broker 실세  
+align 연맹  
+constantly 끊임없이  
+seek 시도하다  
+in vain 헛되이  
+stitch together ~을 봉합하다, 만들어내다.  
+regional disconnectedness 지역 단절  
+capital intensive 자본 집약적인  
+infrastructure 사회 기반 시설  
+capital necessary 자금, 자본금  
+
+## # 3  
+constitute 구성하다  
+glacier 빙하  
+polar 극지방  
+seawater = Saltwater 바닷물  
+indeed 실제로  
+potable 마실 수 있는  
+antiquity 고대  
+terrestrial 육상의  
+atmosphere 대기  
+
+# chapter 22  
+
+## # 1  
+
+demographic 인구 통계  
+household 가구 (furniture X)
+structure = fabric 구조  
+preference 선호  
+setting 환경  
+matter 중요하다  
+urban 도시의  
+amenity 편의 시설  
+environmental footprint 환경 파괴  
+equated 동일시 하다  
+downsized 감소한  
+solar panel 태양전자판  
+dot 점재하다, 점으로 덮다  
+granite 화강암  
+countertop 조리대 상판  
+property 부동산  
+
+## # 2
